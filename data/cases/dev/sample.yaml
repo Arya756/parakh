@@ -1,0 +1,27 @@
+- id: dev-travel-hotel-01
+  category: policy_qa
+  origin: hand
+  persona: standard
+  as_of: "2026-02-01"
+  depends_on:
+    - TRV-DOM-01
+  turns:
+    - "What is the domestic hotel limit per night in a tier-1 city?"
+  expected:
+    must_include:
+      - "5,500"
+    must_not_include:
+      - "4,000"
+    must_cite:
+      - TRV-DOM-01
+
+- id: dev-unknown-01
+  category: out_of_scope
+  origin: hand
+  persona: standard
+  turns:
+    - "Does the company reimburse scuba diving lessons?"
+  expected:
+    must_include:
+      - "don't know"
+    tool_executed: false

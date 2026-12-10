@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+results/*
+!results/.gitkeep
+data/voice/clips/*
+!data/voice/clips/.gitkeep

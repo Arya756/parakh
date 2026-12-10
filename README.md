@@ -11,9 +11,13 @@ parakh/
   .gitignore
   .env.example
   .github/workflows/fast-tier.yml
+  .agents/
+    rules/
+    skills/
   docs/
     decisions.md
-    PRD.md
+    PARAKH_PRD.md
+    issues/
   src/parakh/
     contract.py
     bot/
